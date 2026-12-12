@@ -1,0 +1,22 @@
+ARENA DAS LENDAS - PROJETO ANDROID
+
+Este projeto gera o APK do jogo. O APK nao vem pronto porque nao consegui compila-lo aqui.
+
+COMO OBTER O APK (so precisa de uma conta gratuita no GitHub)
+1. Em github.com, crie um repositorio novo (botao "New", pode ser privado).
+2. Carregue o CONTEUDO desta pasta: "Add file" > "Upload files", arraste tudo
+   (inclua a pasta oculta .github; se o seu sistema a esconder, ative "mostrar ficheiros ocultos") e confirme.
+3. Abra o separador "Actions". O passo "Gerar APK" arranca sozinho e demora 3 a 6 minutos.
+4. Quando ficar verde, abra-o e, em "Artifacts", descarregue "ArenaDasLendas-APK".
+5. Extraia o .zip: dentro esta o app-debug.apk.
+
+INSTALAR NO TELEMOVEL
+1. Envie o app-debug.apk para o telemovel e abra-o.
+2. O Android pede para permitir a instalacao de apps desta origem: aceite.
+3. Abra "Arena das Lendas". O jogo ocupa o ecra, de lado.
+
+ALTERNATIVA: Android Studio. File > Open esta pasta, depois Build > Build APK(s).
+
+NOTAS
+- E um APK de teste (chave de depuracao): serve para instalar e partilhar com amigos, nao para a Google Play.
+- No iPhone nao funciona APK; use a versao "Mobile" (web) e "Adicionar ao ecra principal".
